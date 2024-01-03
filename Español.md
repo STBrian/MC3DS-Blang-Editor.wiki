@@ -2,7 +2,7 @@
 
 Estos archivos contienen todos los textos que se usan en el juego y hay uno por cada idioma que el juego tiene.
 
-Estos están divididos en 2 partes: La primera es un indexado donde se encuentran algo que parece ser un id por cada texto seguido de su respectiva posición dentro de la segunda parte del archivo; en la segunda parte se encuentran todos los textos en codificación utf-8, cada uno se encuentra separado por un byte 0x00.
+Estos están divididos en 2 partes: La primera es un indexado donde se encuentran algo que parece ser un identificador por cada texto seguido de su respectiva posición dentro de la segunda parte del archivo; en la segunda parte se encuentran todos los textos en codificación utf-8, cada uno se encuentra separado por un byte 0x00.
 
 ## Parte de Indexado
 Es la primera parte de las 2 en las que se divide el archivo Blang. Realmente no sé el nombre, pero puesto a que es donde se encuentra un índice de dónde está cada texto en el archivo lo llamaré así.
@@ -25,7 +25,7 @@ Seguido de esto inicia el índice. Aquí deberán estar la cantidad de elementos
 * Byte 8 ---
 
 ## Parte de Textos
-La segunda parte del archivo, dónde se encuentran todos los textos en codificación utf-8 y separados por un byte 0x00.
+La segunda parte del archivo, dónde se encuentran todos los textos en codificación UTF-8 y separados por un byte 0x00.
 
 Al igual que la primera parte, esta también se define su longitud, pero a diferencia de la anterior, tiene la longitud en bytes que ocupa todo el texto junto, incluyendo los separadores/terminadores.
 
